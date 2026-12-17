@@ -1,19 +1,31 @@
 ## Hi, I'm Morro
 
-Core developer at an early-stage startup, focused on building real products from idea to delivery.
+### About
 
-- 💻 Working on product engineering, automation, and internal tools
-- 🛠 Interested in backend systems, developer tools, AI workflows, and media-related products
-- 🌏 Mainly use Chinese and English
-- ✨ Building in public, learning in public
+<a href="https://ghfind.com/u/3506897731?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/3506897731?variant=radar&theme=dark&lang=en" />
+    <img src="https://ghfind.com/api/card/mini/3506897731?variant=radar&theme=dark&lang=en" alt="GitHub Roast 评分卡" width="99%"/>
+  </picture>
+</a>
 
----
+### Building
 
-### What I’m Working On
+<div align="left">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=3506897731&show_icons=true&include_all_commits=true&theme=default&hide_border=false" width="52%">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3506897731&layout=compact&langs_count=8&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&theme=default&hide_border=false#gh-light-mode-only" width="47%">
+</div>
 
-- Product development for startup projects
-- Internal tools and workflow automation
-- Exploring Rust, Python, React, and practical AI applications
+#### Web
+
+<p>
+  <a href="https://github.com/3506897731/morro-portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=3506897731&repo=morro-portfolio&theme=default&hide_border=true" height="120" />
+  </a>
+  <a href="https://github.com/3506897731/3506897731.github.io">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=3506897731&repo=3506897731.github.io&theme=default&hide_border=true" height="120" />
+  </a>
+</p>
 
 ---
 
@@ -31,3 +43,5 @@ Core developer at an early-stage startup, focused on building real products from
 ### Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%E6%A2%A6%E7%92%A0-%E9%BD%90-284b06413/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](morro.biubiu@gmail.com)
+[![Blog](https://img.shields.io/badge/Blog-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://3506897731.github.io/)
